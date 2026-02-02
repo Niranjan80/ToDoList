@@ -1,0 +1,151 @@
+/* Main sidebar container */
+.sidebar {
+  width: clamp(240px, 20vw, 280px); /* Auto-adjusting width between 240px and 280px based on viewport */
+  background-color: #141414;
+  color: #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-right: 1px solid #333333;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  padding: 18px 20px;
+}
+
+/* Responsive adjustments for logo on smaller screens */
+@media (max-width: 768px) {
+  .logo-main {
+    font-size: 1.5rem; /* Smaller logo on mobile */
+  }
+  .logo-furigana {
+    font-size: 1rem; /* Smaller furigana on mobile */
+  }
+}
+
+/* Logo section */
+.sidebar-logo {
+  padding: 0px 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-main {
+  font-family: 'Noto Sans', system-ui, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.125rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.logo-furigana {
+  font-family: 'Noto Sans JP', 'Noto Sans', system-ui, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 1.25rem; /* ~13px */
+  color: #cbd5e1;
+  line-height: 1;
+}
+
+/* General section styles */
+.sidebar-section {
+  padding: 10px 0;
+  border-bottom: 1px solid #333333;
+}
+
+.section-title {
+  font-size: 0.8rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.make-list-btn {
+  background-color: #e5e5e5; /* Blue background for better UI */
+  color: #141414; /* White text */
+  border: none;
+  padding: 14px 16px; /* Slightly more padding for better touch */
+  border-radius: 8px; /* Rounded corners for modern look */
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600; /* Medium weight for better readability */
+  transition: all 0.3s ease; /* Smooth transitions */
+  width: 100%; /* Full width */
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.make-list-btn:hover {
+  background-color: #ffffff; /* Darker blue on hover */
+  transform: translateY(-1px); /* Slight lift effect */
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3); /* Subtle shadow */
+}
+
+.make-list-btn:active {
+  transform: translateY(0); /* Reset lift on click */
+}
+
+.add-remainder-btn {
+  background-color: #e5e5e5; /* Green background for remainder button */
+  color: #141414; /* White text */
+  border: none;
+  padding: 12px 16px; /* Consistent padding */
+  border-radius: 8px; /* Rounded corners */
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600; /* Medium weight */
+  transition: all 0.3s ease; /* Smooth transitions */
+  width: 100%; /* Full width */
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.add-remainder-btn:hover {
+  background-color: #ffffff; /* Darker green on hover */
+  transform: translateY(-1px); /* Slight lift */
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.5); /* Green glow effect */
+}
+
+.add-remainder-btn:active {
+  transform: translateY(0); /* Reset lift on click */
+}
+
+.remainder-content {
+  font-size: 14px;
+  color: #d1d5db;
+  margin: 0;
+}
+
+/* Footer section */
+.sidebar-footer {
+  padding: 16px 16px;
+  border-top: 1px solid #333333;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top:auto ; 
+  margin-bottom: 24px; /* Push footer to bottom */
+}
+
+.sidebar-footer p {
+  margin: 0;
+}
+
+/* Scrollbar styling (optional) */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #444444;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
